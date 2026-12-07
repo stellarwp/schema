@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. This project adhere to the [Semantic Versioning](http://semver.org/) standard.
 
+## [3.2.1] 2026-12-07
+
+* Fix - `delete_many()` and `delete()` now pass IDs to the query as prepared placeholders, so string values are escaped. Non-numeric IDs are ignored for integer columns, and duplicate IDs are removed.
+
+[3.2.1]: https://github.com/stellarwp/schema/releases/tag/3.2.1
+
 ## [3.2.0] 2026-01-05
 
 * Feature - Add support for nested sub-WHERE clauses in `paginate()` and `get_total_items()` methods. This allows building complex queries like `WHERE (col1 = 'a' OR col2 = 'b') AND col3 = 'c'`.

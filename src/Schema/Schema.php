@@ -5,7 +5,7 @@ namespace StellarWP\Schema;
 use StellarWP\Schema\Config;
 
 class Schema {
-	const VERSION = '3.0.0';
+	const VERSION = '3.2.1';
 
 	/**
 	 * Container object.
