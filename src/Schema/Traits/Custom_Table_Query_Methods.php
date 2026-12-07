@@ -177,7 +177,7 @@ trait Custom_Table_Query_Methods {
 	 * Deletes multiple rows from the table.
 	 *
 	 * @since 3.0.0
-	 * @since TBD IDs are passed to the query as placeholders, non-numeric IDs are ignored for integer columns, and duplicates are removed.
+	 * @since 3.2.1 IDs are passed to the query as placeholders, non-numeric IDs are ignored for integer columns, and duplicates are removed.
 	 *
 	 * @param array<int|string> $ids        The IDs of the rows to delete.
 	 * @param string            $column     The column to use for the delete query.
